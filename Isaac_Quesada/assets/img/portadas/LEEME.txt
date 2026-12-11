@@ -1,0 +1,7 @@
+Fotos de portada de cada página de área
+Formato horizontal 16:9, mínimo 1920 x 1080 px, en .webp
+  laboral.webp
+  corporativo.webp
+  sector-publico.webp
+Se oscurecen automáticamente con una capa azul para que el texto se lea.
+Mientras no existan, se muestra un fondo azul marino.

@@ -1,0 +1,35 @@
+// =========================================================
+// VARIABLES — Isaac Quesada · Abogado
+// Cambie aquí la marca de cada cliente
+// =========================================================
+
+// Paleta
+$paper:   #f6f3ee;   // fondo general
+$paper-2: #ece6dc;   // bloques alternos
+$white:   #fffdf9;
+$navy:    #0f1e33;   // texto y fondo oscuro
+$navy-2:  #1b2d47;
+$soft:    #5b6575;   // texto secundario
+$line:    #d9d1c4;
+$gold:    #a8834a;   // acento de marca
+$gold-2:  #c9a66b;
+$mute:    #8d99ad;   // texto apagado sobre fondo oscuro
+$whatsapp:#25d366;
+
+// Tipografías (Google Fonts)
+$serif: 'Fraunces', Georgia, serif;
+$sans:  'Inter', system-ui, -apple-system, sans-serif;
+
+// Medidas
+$max:   1240px;
+$radio: 18px;
+$ease:  cubic-bezier(.2,.7,.1,1);
+
+// Sombras
+$sombra-suave: 0 10px 30px rgba($navy, .08);
+$sombra-media: 0 26px 50px -24px rgba($navy, .35);
+
+// Puntos de quiebre
+$bp-lg: 960px;
+$bp-md: 900px;
+$bp-sm: 560px;

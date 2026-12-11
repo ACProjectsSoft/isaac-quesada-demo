@@ -1,0 +1,47 @@
+// =========================================================
+// FUNCIONES Y MIXINS
+// =========================================================
+@use "sass:math";
+@use "variables" as *;
+
+// Píxeles a rem (base 16px)
+@function rem($px) { @return math.div($px, 16) * 1rem; }
+
+// Color con transparencia
+@function transparente($color, $opacidad) { @return rgba($color, $opacidad); }
+
+// Media query desde un ancho mínimo / hasta un ancho máximo
+@mixin desde($ancho) { @media (min-width: $ancho) { @content; } }
+@mixin hasta($ancho) { @media (max-width: $ancho - .02px) { @content; } }
+
+@mixin centrar-flex($direccion: row) {
+  display: flex; flex-direction: $direccion; align-items: center; justify-content: center;
+}
+
+// Botón con colores por parámetro
+@mixin boton($fondo, $texto, $hover-fondo, $hover-texto: $texto) {
+  display: inline-flex; align-items: center; gap: .6em;
+  padding: .95em 1.6em; border: 0; border-radius: 999px;
+  background: $fondo; color: $texto;
+  font: inherit; font-weight: 600; font-size: rem(15.5);
+  text-decoration: none; cursor: pointer;
+  transition: transform .4s $ease, background .3s, color .3s;
+  &:hover { transform: translateY(-2px); background: $hover-fondo; color: $hover-texto; }
+}
+
+// Tarjeta que se eleva al pasar el cursor
+@mixin tarjeta-elevable($borde-hover: $gold-2) {
+  border-radius: $radio;
+  transition: transform .5s $ease, box-shadow .5s $ease, border-color .4s;
+  &:hover { transform: translateY(-6px); box-shadow: $sombra-media; border-color: $borde-hover; }
+}
+
+// Línea dorada que se dibuja al pasar el cursor
+@mixin subrayado-animado {
+  position: relative;
+  &::after {
+    content: ""; position: absolute; left: 0; bottom: -4px; width: 100%; height: 1px;
+    background: $gold; transform: scaleX(0); transform-origin: right; transition: transform .4s $ease;
+  }
+  &:hover::after { transform: scaleX(1); transform-origin: left; }
+}

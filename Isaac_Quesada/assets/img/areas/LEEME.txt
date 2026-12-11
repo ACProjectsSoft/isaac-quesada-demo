@@ -1,0 +1,6 @@
+Fotos de las tarjetas de áreas (página de inicio)
+Formato horizontal 4:3, mínimo 1200 x 900 px, en .webp
+  laboral.webp
+  corporativo.webp
+  sector-publico.webp
+Mientras no existan, se muestra el ícono del área.

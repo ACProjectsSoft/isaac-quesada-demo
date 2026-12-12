@@ -365,10 +365,10 @@ html.modal-open{overflow:hidden}
 
 
 /* 12. RETRATO CON EFECTO DE GALERÍA (tomado de Essenza) ================= */
-// Blanco y negro → color, acercamiento, marco dorado que se abre en círculo
+// A color siempre: al activarse se aviva, se acerca, marco dorado que se abre en círculo
 // y pie de foto que sube. En pantallas táctiles se activa al aparecer.
 .portrait{margin:0}
-.portrait img{filter:grayscale(.75) brightness(.9);transition:transform 1s $ease,filter .7s ease}
+.portrait img{filter:saturate(.9) brightness(.94);transition:transform 1s $ease,filter .7s ease}
 .portrait::before{content:"";position:absolute;inset:0;z-index:2;margin:rem(14);border:1px solid $gold-2;border-radius:10px;
   clip-path:circle(0% at 50% 50%);transition:clip-path .8s $ease;pointer-events:none}
 .portrait__cap{position:absolute;inset:auto 0 0 0;z-index:1;padding:rem(56) rem(26) rem(24);display:grid;gap:4px;text-align:left;

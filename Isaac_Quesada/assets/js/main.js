@@ -315,3 +315,12 @@ if (MOTION) {
   gsap.to('.hero__content', { y: -90, autoAlpha: 0, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom 35%', scrub: true } });
   gsap.to('.hero__media picture', { scale: 1.12, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
 })();
+
+/* ---------- Retrato: en pantallas táctiles el efecto se activa al aparecer ---------- */
+(function () {
+  var pr = document.querySelector('.portrait');
+  if (!pr || matchMedia('(hover: hover)').matches || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (es) {
+    es.forEach(function (e) { pr.classList.toggle('activo', e.intersectionRatio > .55); });
+  }, { threshold: [0, .55, 1] }).observe(pr);
+})();
